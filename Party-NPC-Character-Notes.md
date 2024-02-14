@@ -1,5 +1,5 @@
-**Flux **- - _Causticsoul Genasi Assault swordmage_. Longsword and cloth armor. 
-Born near passage to human parents. Terrified of their magic (and the shame of the rumors that the mother must have had sex with a genie), their parents abandoned them to Arcanix at a young age. Eventually they joined the military. Was a promising young Sargeant under Gareth in Aundair military. Later came back to be a guard at Arcanix, and was one of the first to personally work for Gareth. Became his most trusted person for recovering artifacts. Was essentially Gareths right hand person. Quiet, intense, and determined. Very mission oriented, and can be a bit obsessive. 
+**Flux**- - _Causticsoul Genasi Assault swordmage_. Longsword and cloth armor. 
+Born near passage to human parents. Terrified of their magic (and the shame of the rumors that the mother must have had sex with a genie), their parents abandoned them to Arcanix at a young age. Eventually they joined the military. Was a promising young Sergeant under Gareth in Aundair military. Later came back to be a guard at Arcanix, and was one of the first to personally work for Gareth. Became his most trusted person for recovering artifacts. Was essentially Gareths right hand person. Quiet, intense, and determined. Very mission oriented, and can be a bit obsessive. 
 Feeling guilty over not picking up on the arcana signatures at the Slaughter of Elkrund.
 
 **Kazamahl Dawnshield Kolakatho** - - _Goliath Paladin of Dol Dorn_ from the star peaks. Wields massive Falchion and Plate armor. 
