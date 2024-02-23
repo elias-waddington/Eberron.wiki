@@ -1,6 +1,4 @@
-We've got several major powers in Eberron today.
-
-**Dhakhaani Empire** - _the Monstrous Kingdom_
+## **Dhakhaani Empire** - _the Monstrous Kingdom_
 Dhakhaan has incorporated most of the territories in 
 
 Subfactions of Dhakhaan are:
@@ -22,3 +20,6 @@ Kech Dar (Kech of Shadows): This kech would operate in secrecy, handling espiona
 Kech Vadam (Kech of the Arcane): As mentioned earlier, this kech would focus on magic and the arcane arts, harnessing mystical energies to enhance the empire's power and influence. They would conduct magical research, train spellcasters, and develop arcane technologies to advance the empire's interests.
 
 Kech Korran (Kech of Engineers): This kech would be responsible for infrastructure and technological advancement. They would design and construct buildings, roads, bridges, and other essential infrastructure projects, as well as develop innovative technologies to improve the empire's efficiency and productivity.
+
+## The Elven Alliance - Valenar, Aerenal, Sulatar, and Umbragen
+
