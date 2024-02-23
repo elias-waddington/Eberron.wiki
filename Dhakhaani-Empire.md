@@ -1,5 +1,4 @@
-## **Dhakhaani Empire** - _the Monstrous Kingdom_
-Dhakhaan has incorporated most of the territories in 
+Dhakhaan has incorporated most of the territories in Khorvaire. 
 
 Subfactions of Dhakhaan are:
 Kech Volaar - Word Bearers - Public Facing Addresses, etc., Led by
