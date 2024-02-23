@@ -7,7 +7,7 @@ Season 2 of Eberron starts in YK 1022 after the events of Kamira and Quarion's C
 
 [Party Members - NPCs](https://github.com/elias-waddington/Eberron/wiki/Party-NPC-Character-Notes)
 
-[Meli and Tamari]()
+[Meli and Dr. Tamarin and Snotticus](https://github.com/elias-waddington/Eberron/wiki/Meli-and-Dr.-Tamarin)
 
 ## Places
 
