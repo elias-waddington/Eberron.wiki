@@ -13,7 +13,11 @@ Season 2 of Eberron starts in YK 1022 after the events of Kamira and Quarion's C
 
 ## Places
 
-[Major Political Power](https://github.com/elias-waddington/Eberron/wiki/Major-Powers)
+[Dhakhaani Empire](https://github.com/elias-waddington/Eberron/wiki/Dhakhaani-Empire)
+
+[Elven Alliance](https://github.com/elias-waddington/Eberron/wiki/Major-Powers)
+
+[Sarlonan Kingdoms]
 
 ## Notes
 
