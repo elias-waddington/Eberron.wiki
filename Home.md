@@ -7,6 +7,8 @@ Season 2 of Eberron starts in YK 1022 after the events of Kamira and Quarion's C
 
 [Party Members - NPCs](https://github.com/elias-waddington/Eberron/wiki/Party-NPC-Character-Notes)
 
+[Meli and Tamari]()
+
 ## Places
 
 [Major Political Power](https://github.com/elias-waddington/Eberron/wiki/Major-Powers)
