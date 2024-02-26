@@ -1,3 +1,21 @@
+2/26/2024
+Plan:
+Mihana's fate
+Plan with the warforged
+
+Notes:
+Most wanted list shows agents in every nation. In particular:
+- Dhakhaan does not trust Zilargo. They've resisted dhakhaani culture, the Dhak language, and have stayed staunchly independent. ZIA publishes a lot of information, but Dhakhaan is aware that they aren't sharing everything they know. 
+- Zilargo: The most well-known individual critical of Dkakhaan is Dr. Haskal, wealthy and powerful librarian of the Library of Korranberg. She has penned many critical documents about the stagnation of empire and that smaller, fractured states lead to greater diversity and progress. 
+- Thrane: John the Half-Orc Bishop is well-known to be critical of the Dhakhaani regime. Itch has heard legends of him, before Itch was born, John went on a pilgrimage through his town (Schmell knows him!). He wants more liberties for religion and doesn't like that worship of the Keepers have been canonized into the Church of the Silver Flame.
+- Mror Holds: Have been holding out against Dhakhaan but are de-facto part of the empire, in the way that the US was de facto entente in WW1. H. Kundarak has discussed ways to maintain hold over the monetary features of their house before the Empire takes full control over their own finances. 
+
+Hot button issues:
+- Freedom of observation. Rumors abound that some people are taken from their homes because they are suspected of having seen or heard something that they shouldn't have. Only affects paranoid communities in insurgent areas. 
+- Troll rights. Universal, but limited. 
+- Unemployment. Stagnation has caused limited growth in employment, and the babyboom has led to a lot of unemployed individuals. Some public works projects are being undertaken to try to offset this, including canal projects and large standing armies and guards (like Thailand!)
+
+
 2/22/2024
 
 Plan: 
