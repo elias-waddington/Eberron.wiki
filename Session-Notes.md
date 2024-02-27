@@ -1,4 +1,17 @@
 2/26/2024
+To do next time:
+- List of potential rebel factions and who they have to work with directly
+
+Plan: False flag an attack on Greenblade the day before the attack. Get the people out, but make sure the people escape. Make the Dhakhaani Empire fail, make them look weak and ineffectual. 
+
+Need to:
+- Get city leaders in on it
+- Get escape routes set up
+- All while secret
+- Get mercs and titan support
+
+Recall for repair parts requiring a few titans to be shipped out.
+
 Rumor: Kobold with a fat ass trying to start an uprising in Eastern Darguun.
 
 Plan:
