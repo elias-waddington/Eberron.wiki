@@ -1,6 +1,9 @@
 2/26/2024
+Rumor: Kobold with a fat ass trying to start an uprising in Eastern Darguun.
+
 Plan:
 Mihana's fate
+Fate of the spy - burned it all, let most of them alive.
 Plan with the warforged
 
 Notes:
@@ -19,7 +22,7 @@ Hot button issues:
 2/22/2024
 
 Plan: 
-Mihana's fate
+Mihana's fate - let go, with relationship with K'Vitulai.
 Extent of empire's surveillance
 return to the Warforged and start to plan
 interrogate knight of eyes
