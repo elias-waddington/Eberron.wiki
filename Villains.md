@@ -1,7 +1,7 @@
 Major villains of the campaign:
 
-Commander Killian
+Commander Killian. 
 
-Them
+Them. 
 
-A group of Rakshasa 
+Lady Illmarrow, Erandis Vol, Transcendent. 
