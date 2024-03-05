@@ -10,3 +10,5 @@ Players plan to figure out how to set a trap to get him into a mistake, or use t
 Them. 
 
 Lady Illmarrow, Erandis Vol, Transcendent. 
+
+** Dr. Tafyx Haskal **
