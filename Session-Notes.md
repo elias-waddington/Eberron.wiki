@@ -1,3 +1,18 @@
+5/7/2024
+
+Last time: Selected 4 specific groups to work with.
+1. The Hill Tribes, Shadowmarches. Itch's people. Focus: Deindustrialization. 
+2. Olian's Druids, Eldeen. Focus: Deindustrialization. 
+3. Emerald Claw of Karrnath. Focus: Restoration of Karrn and Galifar. By far the most powerful anti-establishment organization around.
+4. John's disciplines in Flamekeep. Focus: Reformation of the Church of the Silver Flame to return to Gatekeeper Druidic practices.
+
+Plan:
+1. Refresh on Korranberg.
+Streetwise on all (adv to Gareth) to discover large population of Enekos (originally suspected of being Goliaths or Ogres). Question: why are there so many?
+
+2. Travel to 
+
+
 2/26/2024
 To do next time:
 - List of potential rebel factions and who they have to work with directly
