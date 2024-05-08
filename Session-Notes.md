@@ -8,10 +8,15 @@ Last time: Selected 4 specific groups to work with.
 
 Plan:
 1. Refresh on Korranberg.
-Streetwise on all (adv to Gareth) to discover large population of Enekos (originally suspected of being Goliaths or Ogres). Question: why are there so many?
+Streetwise on all (adv to Gareth) to discover large population of Enekos (originally suspected of being Goliaths or Ogres). Question: why are there so many? Headmaster Ornik's secretary (doctor) gave them the location of the Isle of Dread.
 
-2. Travel to 
+Note: Georgi the half-ogre intends to send a letter to Gareth about the ogres retired out of town. Georgi will be 'replaced' soon.
 
+Update: New order of events:
+1. Mror Holds. Secure funding.
+2. Emerald Claw. Secure military/network.
+3. Flamekeep: Secure the Church.
+4 & 5. Olian/ Hill Tribes
 
 2/26/2024
 To do next time:
