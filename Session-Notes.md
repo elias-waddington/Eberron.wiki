@@ -9,6 +9,14 @@ Mror hold is a lose alliance of dwarven clans headquartered at Krone Peak. They'
 
 Morrikan's chief advisor is Ahmad ibn Fadlan, a venerated scholar, traveler, and visionary for the future of h. kundarak who is keen and updated on the news. Asmar el-Vohra is an eager, ambitious younger dwarf with a interest in betting against the empire (think big short - betting against the empire). Jubair el-Noorani has connections with the Lhazaar pirates and his wife, Naadiya el-Younes, is an expert money launderer. They operate out of a merchant's hookah lounge called Qalyan. They have information on a shipment from the wayfinder tundra that has reported to have found a huge amount of gold and other precious metals. Lhazaar plans to raid the caravan, and the party is welcome to take the treasure and split it 50/50.
 
+
+Gives gifts of home made juice, goblin bread, gibbering moss, and other things.
+
+Results:
+- Met Ahmad and Asmar, they're huge supporters, have pledged ~20 million GP to the coffers of the rebellion post-attack. Very impressed by combat planning. 
+- Plan is to take the treasure boat and, with a skeleton crew, crash it into Flamekeep and demonstrate that the government was lying about the gold they found in the north.
+- 
+
 5/7/2024
 
 Last time: Selected 4 specific groups to work with.
