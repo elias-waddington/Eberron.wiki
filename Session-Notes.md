@@ -1,3 +1,14 @@
+5/13/2024
+Last time: Updated the order of places to go.
+1. Mror Holds. Secure funding.
+2. Emerald Claw. Secure military/network.
+3. Flamekeep: Secure the Church.
+4 & 5. Olian/ Hill Tribes
+
+Mror hold is a lose alliance of dwarven clans headquartered at Krone Peak. They're abbassid-coded such that the many clans have skirmishes but mostly pledge loyalty to the sultan of Kundarak, Morrikan. Kundarak's color is blue. 
+
+Morrikan's chief advisor is Ahmad ibn Fadlan, a venerated scholar, traveler, and visionary for the future of h. kundarak who is keen and updated on the news. Asmar el-Vohra is an eager, ambitious younger dwarf with a interest in betting against the empire (think big short - betting against the empire). Jubair el-Noorani has connections with the Lhazaar pirates and his wife, Naadiya el-Younes, is an expert money launderer. They operate out of a merchant's hookah lounge called Qalyan. They have information on a shipment from the wayfinder tundra that has reported to have found a huge amount of gold and other precious metals. Lhazaar plans to raid the caravan, and the party is welcome to take the treasure and split it 50/50.
+
 5/7/2024
 
 Last time: Selected 4 specific groups to work with.
