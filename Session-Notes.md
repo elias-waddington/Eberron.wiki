@@ -1,3 +1,7 @@
+5/23/2024
+Last time: Met with Ahmad to secure funding. Need to meet Jubair and Naadiya to prepare for ship assault.
+
+
 5/13/2024
 Last time: Updated the order of places to go.
 1. Mror Holds. Secure funding.
