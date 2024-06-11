@@ -7,6 +7,8 @@ Other names:http://klubbsaga2015.wikidot.com/karrnath#:~:text=Karrnathi%20Names,
 
 Add character inspiration card with specified cuts.
 
+Barthus family
+
 5/13/2024
 Last time: Updated the order of places to go.
 1. Mror Holds. Secure funding.
