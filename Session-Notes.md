@@ -5,7 +5,7 @@ High priest Malevanor is in the Crimson Monestary in Atur. To find him, the Gloa
 
 Other names:http://klubbsaga2015.wikidot.com/karrnath#:~:text=Karrnathi%20Names,-Karrns%20usually%20have&text=Female%3A%20Adalgisa%2C%20Alinda%2C%20Asta,%2C%20Theda%2C%20Valpaea%2C%20Vaunn.
 
-
+Add character inspiration card with specified cuts.
 
 5/13/2024
 Last time: Updated the order of places to go.
