@@ -8,6 +8,7 @@ Players attacked and killed 2 Ascended Blood Legionaries. High priest Malevanor 
 If they bring up democracy, the Blood will push for Karrn or Kamira as lead.
 
 
+
 5/23/2024
 Last time: Met with Ahmad to secure funding. Need to meet Jubair and Naadiya to prepare for ship assault.
 
