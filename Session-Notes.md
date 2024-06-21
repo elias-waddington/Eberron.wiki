@@ -1,3 +1,13 @@
+6/20/2024
+Players attacked and killed 2 Ascended Blood Legionaries. High priest Malevanor awaits and will ask the following:
+- What is your vision for the future if your rebellion succeeds?
+- What's your goal?
+- What ideology drives you?
+- Why are you here? What do you need from the Blood?
+
+If they bring up democracy, the Blood will push for Karrn or Kamira as lead.
+
+
 5/23/2024
 Last time: Met with Ahmad to secure funding. Need to meet Jubair and Naadiya to prepare for ship assault.
 
@@ -7,7 +17,7 @@ Other names:http://klubbsaga2015.wikidot.com/karrnath#:~:text=Karrnathi%20Names,
 
 Add character inspiration card with specified cuts.
 
-Barthus family
+Barthus family is deeply connected with the Blood of Vol and is a sort of shell family that enables the Blood to have extended civilian reach.
 
 5/13/2024
 Last time: Updated the order of places to go.
